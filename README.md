@@ -9,7 +9,7 @@ A minimalist, high-performance URL shortener service built with Go 1.22+. This p
 - **Clean Architecture**: Simple and readable code under 100 lines.
 
 ## Prerequisites
-- **Go 1.22** or higher (required for the new `ServeMux` features and `rand/v2`).
+- **Go 1.22** or higher (required for the `NewServeMux` features and `rand/v2`).
 
 ## Getting Started
 
